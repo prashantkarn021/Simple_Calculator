@@ -39,7 +39,7 @@ def square():
 
 # Main Window
 root = tk.Tk()
-root.title("Attractive Calculator")
+root.title("Calculator")
 root.geometry("500x550")
 root.resizable(False, False)
 root.config(bg="#ecf0f3")
